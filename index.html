@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Learning Orchestrator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* A little extra style for better scrollbars and markdown */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1f2937; /* bg-gray-800 */
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #4b5563; /* bg-gray-600 */
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #6b7280; /* bg-gray-500 */
+        }
+         /* Basic prose styles for markdown rendering */
+        .prose {
+            color: #d1d5db; /* text-gray-300 */
+        }
+        .prose h1, .prose h2, .prose h3, .prose h4, .prose h5, .prose h6 {
+            color: #f9fafb; /* text-gray-50 */
+        }
+        .prose a {
+            color: #22d3ee; /* text-cyan-400 */
+        }
+        .prose code {
+            color: #f0abfc; /* text-fuchsia-300 */
+            background-color: rgba(31, 41, 55, 0.5);
+            padding: 0.2em 0.4em;
+            border-radius: 0.25rem;
+        }
+        .prose pre {
+             background-color: rgba(17, 24, 39, 0.8);
+        }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+        "react": "https://aistudiocdn.com/react@^19.2.0",
+        "@google/genai": "https://aistudiocdn.com/@google/genai@^1.27.0",
+        "react-markdown": "https://aistudiocdn.com/react-markdown@^10.1.0",
+        "remark-gfm": "https://aistudiocdn.com/remark-gfm@^4.0.1",
+        "react/": "https://aistudiocdn.com/react@^19.2.0/"
+      }
+    }
+    </script>
+</head>
+<body class="bg-gray-900">
+    <div id="root"></div>
+    <script type="module" src="./index.tsx"></script>
+</body>
+</html>
